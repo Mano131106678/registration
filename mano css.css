@@ -1,0 +1,68 @@
+h1{
+    color:rgb(3, 3, 3);
+    background-color: chocolate;
+}
+body{
+     color:rgb(3, 3, 3);
+     background-color: rgb(216, 162, 224);
+
+}
+p{
+    color: cadetblue;
+}
+ol{
+    color: darkblue;
+}
+.para{
+    color: darkblue;
+    /* class */
+}
+#para{ 
+    color: darkblue;    
+    /* id */
+}
+h1,h2,h3,p{
+    color: darkblue;
+    /* group selector  */
+}
+h1{
+    border: 3px solid black;
+    padding: 30px 50px 20px 40px;
+    margin: 50px;
+    margin: 30px 50px 20px 40px;
+}
+span{
+    background-color: aquamarine;
+    display: inline-block;
+    width: 200px;
+    height:200px;
+}
+.box{
+    background-color: cadetblue;
+    width: 300px;
+    height: 300px;
+}
+.bo{
+    background-color: cadetblue;
+    width: 100px;
+    height: 100px;
+}
+.container{
+    background-color: cornflowerblue;
+    height: 100px;
+    display: flex;
+    flex-direction:row ;
+    flex-direction:column;
+    justify-content: space-around;
+    align-items: end;
+
+
+}
+.layout{
+    height: 700px;
+    background-color: aqua;
+    display: grid;
+    grid-template-columns: 1fr 300px 20%;
+    grid-template-rows: 200px 1fr 100px;
+    gap: 20px;
+}
